@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="MustafaKemalKaya264410024"/>
+        <attribute name="authors" value="musta"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-02 02:08:45 &#214;S"/>
+        <attribute name="created" value="bXVzdGE7TUtBWUE7MjAyNi0xMi0wMjswMToxNzowNiDDllM7MjMzOQ=="/>
+        <attribute name="edited" value="bXVzdGE7TUtBWUE7MjAyNi0xMi0wMjswMjowODo0NSDDllM7MTsyNDUx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;G&#252;venlik alarm&#305; incelendi ve olay analizi ba&#351;lat&#305;ld&#305;.&quot;" newline="True"/>
+            <declare name="S&#305;z&#305;nt&#305;, Temizlendimi, &#304;hlalgercek, tehditvar" type="Boolean" array="False" size=""/>
+            <assign variable="&#304;hlalgercek" expression="True"/>
+            <assign variable="Temizlendimi" expression="False"/>
+            <assign variable="s&#305;z&#305;nt&#305;" expression="True"/>
+            <assign variable="tehditvar" expression="True"/>
+            <output expression="&quot;&#304;hlal ger&#231;ek mi?&quot;" newline="True"/>
+            <input variable="&#304;hlalgercek"/>
+            <if expression="&#304;hlalgercek == True">
+                <then>
+                    <output expression="&quot;Ortadan kald&#305;rma ad&#305;mlar&#305;n&#305; ba&#351;lat.&quot;" newline="True"/>
+                    <output expression="&quot;Tehdit temizlendi mi?&quot;" newline="True"/>
+                    <input variable="Temizlendimi"/>
+                    <if expression="Temizlendimi == True">
+                        <then/>
+                        <else>
+                            <while expression="tehditvar == true">
+                                <output expression="&quot;Ortadan kald&#305;rma ad&#305;mlar&#305;n&#305; tekrarlay&#305;n&quot;" newline="True"/>
+                                <output expression="&quot;Tehdit devam ediyor mu?&quot;" newline="True"/>
+                                <input variable="tehditvar"/>
+                            </while>
+                        </else>
+                    </if>
+                    <output expression="&quot;Veri s&#305;z&#305;nt&#305;s&#305; var m&#305;?&quot;" newline="True"/>
+                    <input variable="S&#305;z&#305;nt&#305;"/>
+                    <if expression="S&#305;z&#305;nt&#305; == True">
+                        <then>
+                            <output expression="&quot;KVKK/Yasal bildirim s&#252;recini ba&#351;lat&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Sadece i&#231; raporlama yap&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Yanl&#305;&#351; alarm, kay&#305;t kapat&#305;ld&#305;.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
